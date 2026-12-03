@@ -24,6 +24,8 @@ you're looking for, see [Getting help](#getting-help) at the end.
 10. [Troubleshooting](#troubleshooting)
 11. [Getting help](#getting-help)
 
+Friends also has [Staying safe](#staying-safe): photo choices, Block and Report.
+
 ---
 
 ## Getting started
@@ -112,16 +114,18 @@ in Settings ▸ Scenic suggestions.
 
 The **Journal** tab is your walking diary.
 
-- **Walks** — every walk, newest first (grouped by month if you like). Tap one
-  to see its route, stats and photos. To delete a walk, open it and choose
-  **Delete Walk**.
+- **Walks** — every walk, newest first (grouped by month if you like). Each
+  shows a photo from the walk; a walk without photos shows a walker in the
+  theme's colours instead. Tap one to see its route, stats and photos. To
+  delete a walk, open it and choose **Delete Walk**.
 - **Photos** — every photo from your walks. With **Photo Stream** (Pro), view
   them as a grid, on a map, or as a timeline, and filter by place or
   favourites.
 - **Places** — the areas you've walked in, with the walks from each.
 
 <p align="center">
-  <img src="images/journal.png" width="200" style="border-radius: 24px; margin: 8px;" alt="The Journal tab, listing your walks">
+  <img src="images/journal-walks.png" width="200" style="border-radius: 24px; margin: 8px;" alt="Journal, Walks: each walk with a photo from it, or a walker for walks without photos">
+  <img src="images/journal.png" width="200" style="border-radius: 24px; margin: 8px;" alt="Journal, Photos: every photo from your walks">
   <img src="images/journal-walk.png" width="200" style="border-radius: 24px; margin: 8px;" alt="A walk in the Journal: its route, photos and story">
 </p>
 
@@ -200,12 +204,21 @@ shared until you invite someone or accept an invite.
 
 ### Inviting a friend
 
-1. Open the **Friends** tab and tap **Invite a Friend**.
-2. Send the link by Messages, email or any app.
+1. Open the **Friends** tab and tap **Invite a Friend**, under your photo.
+   The first time, you'll add a name and agree to the
+   [Community Guidelines](https://garrethboyd.github.io/meander-privacy/community-guidelines).
+2. Send the invite by Messages, email or any app. Each invite is for the
+   person you send it to, so don't pass it on.
 3. When they open it in Meander, they can see your card.
 4. They can **Share Back** so you see theirs too.
 
-On the free plan you can see **1 friend**; Pro shows them all.
+In a group, **Add Friend** on a member sends them a request instead.
+
+**On the free plan you can see 2 friends**; Pro shows them all. If you already
+have 2 and accept another invite, you can **Upgrade**, or **Swap** one of your
+friends for the new one (swapping unfriends them). If Pro ends, your two most
+recently active friends stay visible and the rest are locked, with *Renew Pro
+to see…*, until you renew. Nobody is unfriended.
 
 ### Your sharing settings
 
@@ -229,14 +242,14 @@ Friends **never** see your routes, maps or locations.
 
 ### My Card: how friends see you
 
-Tap **My Card** at the top of the Friends page to see your card exactly as your
-friends do. **Stats** shows what you share; **Activity** shows your recent
+Tap **View My Card**, under your photo at the top of the Friends page, to see
+your card exactly as your friends do. **Stats** shows what you share; **Activity** shows your recent
 walks, achievements and levels. **Edit in Settings** takes you straight to
 your sharing settings.
 
 <p align="center">
   <img src="images/friends-my-card.png" width="200" style="border-radius: 24px; margin: 8px;" alt="My Card, Stats: your name, level and the stats you share">
-  <img src="images/friends-my-activity.png" width="200" style="border-radius: 24px; margin: 8px;" alt="My Card, Activity: your recent walks with their photos, and new levels">
+  <img src="images/friends-my-activity.png" width="200" style="border-radius: 24px; margin: 8px;" alt="Activity: recent walks with their photos across the card, and a new level">
 </p>
 
 ### Activity
@@ -254,7 +267,7 @@ walk you delete, is removed automatically. With Share My Activity off, your
 Activity tab says so, and friends see no activity from you.
 
 <p align="center">
-  <img src="images/friends-my-activity-achievements.png" width="200" style="border-radius: 24px; margin: 8px;" alt="Activity: achievements unlocked and levels reached">
+  <img src="images/friends-my-activity-achievements.png" width="200" style="border-radius: 24px; margin: 8px;" alt="My Card, Activity: walks grouped by week, with levels reached and achievements unlocked">
   <img src="images/friends-my-activity-off.png" width="200" style="border-radius: 24px; margin: 8px;" alt="Activity with Share My Activity off: Not Sharing Activity">
 </p>
 
@@ -281,11 +294,41 @@ Pull down on the Friends tab at any time to get your friends' latest numbers.
   no longer appearing.
 - **Stop Sharing**, at the bottom of Settings ▸ Friends, ends every friendship
   and deletes your Friends card.
+- **Block** someone: see *Staying safe* below.
 
 <p align="center">
   <img src="images/friends-my-card-paused.png" width="200" style="border-radius: 24px; margin: 8px;" alt="My Card with sharing paused">
-  <img src="images/friends-manage.png" width="200" style="border-radius: 24px; margin: 8px;" alt="Manage Friends, with Unfriend beside each friend">
+  <img src="images/friends-manage.png" width="200" style="border-radius: 24px; margin: 8px;" alt="Manage Friends: Photos (Show, Blur or Hide), Unfriend and Block for a friend">
 </p>
+
+### Staying safe
+
+Friends is for people you know. These are yours to use at any time, and the
+other person is never told:
+
+- **Show, Blur or Hide their photos.** On a friend's **Activity** tab, or in
+  **Manage Friends**, choose what you see of their profile photo and walk
+  photos. Blurred photos show when you tap them.
+- **Block.** Tap **⋯** at the top of a friend's page, then **Block**. You're
+  unfriended, and invites and friend requests from them are refused. You both
+  stay in any groups you share; if you own the group, you can remove them. To
+  undo it, go to **Manage Friends ▸ Blocked**.
+- **Report.** Tap **⋯ ▸ Report** on a friend's page, or press and hold one of
+  their activity photos and choose **Report Photo**. Report opens an email to
+  Meander's support, ready for you to send. The person isn't told who reported
+  them. We aim to review reports within 48 hours.
+
+<p align="center">
+  <img src="images/friends-photo-choice.png" width="200" style="border-radius: 24px; margin: 8px;" alt="A friend's Activity, with the Show, Blur and Hide choice for their photos">
+</p>
+
+**Names.** Names with words that aren't allowed are never shared: friends see
+your iCloud name instead until you change it.
+
+**After a report.** If something breaks the
+[Community Guidelines](https://garrethboyd.github.io/meander-privacy/community-guidelines),
+it's removed and the person sees a notice. If it happens again, or for
+anything serious, Friends is removed from their account.
 
 ---
 
@@ -326,6 +369,8 @@ rewards from the last one are still given.
 - **Add Friend** on a member who isn't your friend sends them a request.
 - The creator can **Invite Friends**, **Remove Member** and **Close Group**.
 - Anyone can **Leave Group**.
+- Tap **⋯** beside a member to **Block** or **Report** them, or use the group's
+  menu to **Report Group Name** (if you didn't create it).
 
 Everyone in a group, friends or not, sees each member's name, level, stats and
 challenge progress.
@@ -424,6 +469,12 @@ Your walk is saved. Photos upload the next time you have a connection.
 **I use Meander on two devices.**
 Your Friends choices (name, what you share) are kept on each device, so set
 them the same on both.
+
+**"Friends isn't available on this account."**
+Something shared from this account was reported, reviewed and found to break
+the Community Guidelines, so Friends has been removed.
+Your walks, Journal, Progress and Pro carry on as normal. If you think it's a
+mistake, email **GBMeander@proton.me**.
 
 **Walks aren't appearing in Apple Health.**
 Check **Settings ▸ Health ▸ Data Access & Devices ▸ Meander** and allow Meander
