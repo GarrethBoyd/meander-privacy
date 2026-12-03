@@ -16,13 +16,14 @@ you're looking for, see [Getting help](#getting-help) at the end.
 2. [Going for a walk](#going-for-a-walk)
 3. [Your Journal](#your-journal)
 4. [Progress](#progress)
-5. [Friends](#friends)
-6. [Groups](#groups)
-7. [Meander Pro](#meander-pro)
-8. [Settings](#settings)
-9. [iCloud and your data](#icloud-and-your-data)
-10. [Troubleshooting](#troubleshooting)
-11. [Getting help](#getting-help)
+5. [Walking goals](#walking-goals)
+6. [Friends](#friends)
+7. [Groups](#groups)
+8. [Meander Pro](#meander-pro)
+9. [Settings](#settings)
+10. [iCloud and your data](#icloud-and-your-data)
+11. [Troubleshooting](#troubleshooting)
+12. [Getting help](#getting-help)
 
 Friends also has [Staying safe](#staying-safe): photo choices, Block and Report.
 
@@ -179,7 +180,7 @@ The **Progress** tab shows how far you've come.
 - **Achievements** — medals for milestones, streaks and special walks. Tap one
   to see what it's for. Pro adds more to earn.
 - **Walking goals** — set daily, weekly or monthly goals and track them with a
-  ring.
+  ring (see [Walking goals](#walking-goals)).
 - **Charts** — your walking over time. **Detailed Analytics** (Pro) adds more
   stats and trends.
 - **Monthly Recaps** (Pro) — a look back at each month of wandering.
@@ -193,6 +194,48 @@ The **Progress** tab shows how far you've come.
   <img src="images/achievements.png" width="200" style="border-radius: 24px; margin: 8px;" alt="Your achievements">
   <img src="images/achievement-unlocked.png" width="200" style="border-radius: 24px; margin: 8px;" alt="An achievement you've unlocked">
   <img src="images/achievement-locked.png" width="200" style="border-radius: 24px; margin: 8px;" alt="An achievement still to earn">
+</p>
+
+## Walking goals
+
+Goals give you something to aim for: a distance, a number of walks, or time
+spent walking, each day, week or month.
+
+**Setting a goal.** On the **Walk** tab, tap **Walking Goals**, then **+**.
+Choose:
+
+- **Goal Type** — **Distance**, **Walk Count** or **Duration**
+- **Time Period** — **Daily**, **Weekly** or **Monthly**
+- **Target** — how far, how many, or how long
+
+The preview shows the goal and when it resets. Tap **Create**.
+
+<p align="center">
+  <img src="images/goals-empty.png" width="200" style="border-radius: 24px; margin: 8px;" alt="Goals, with no active goals yet and the + button to add one">
+  <img src="images/goals-new.png" width="200" style="border-radius: 24px; margin: 8px;" alt="New Goal: Goal Type, Time Period, Target and a preview">
+</p>
+
+**Following your goals.** Goals has three tabs:
+
+- **Active** — goals for this day, week or month, with your progress so far
+- **Completed** — goals you've reached, which earn points towards your level
+- **Expired** — goals whose day, week or month ended before you reached them
+
+Each goal covers one day, week or month. When it ends, set a new one for the
+next.
+
+Swipe left on an active goal to **Add to Home**, which shows it as a ring on
+the Walk tab, or to **Delete** it. When you finish a walk, the summary shows how
+far it moved your goals.
+
+<p align="center">
+  <img src="images/goals-active.png" width="200" style="border-radius: 24px; margin: 8px;" alt="An active goal: 5 miles weekly, with progress and when it resets">
+  <img src="images/goals-swipe.png" width="200" style="border-radius: 24px; margin: 8px;" alt="Swiping a goal: Add to Home or Delete">
+</p>
+
+<p align="center">
+  <img src="images/goals-walk-tab.png" width="200" style="border-radius: 24px; margin: 8px;" alt="The Walk tab, with a goal ring under Walking Goals">
+  <img src="images/goals-expired.png" width="200" style="border-radius: 24px; margin: 8px;" alt="An expired goal">
 </p>
 
 ---
@@ -340,8 +383,15 @@ walking challenge. Open the **Groups** page on the Friends tab.
 ### Creating a group
 
 1. Tap **New Group**, give it a name and an emoji.
-2. Pick a challenge and how long it runs.
-3. Invite friends to join.
+2. Pick a challenge, how long it runs and its size: **Easy**, **Steady** or
+   **Stretch**. The preview shows the target, when it ends and the points.
+3. Invite friends to join. They're invited in the app; no link is sent.
+
+<p align="center">
+  <img src="images/groups-empty.png" width="200" style="border-radius: 24px; margin: 8px;" alt="The Groups page with no groups yet, and New Group">
+  <img src="images/groups-new.png" width="200" style="border-radius: 24px; margin: 8px;" alt="New Group: name, emoji and the challenges to choose from">
+  <img src="images/groups-new-challenge.png" width="200" style="border-radius: 24px; margin: 8px;" alt="New Group: how long, size, a preview of the challenge, and friends to invite">
+</p>
 
 ### Challenges
 
@@ -371,6 +421,11 @@ rewards from the last one are still given.
 - Anyone can **Leave Group**.
 - Tap **⋯** beside a member to **Block** or **Report** them, or use the group's
   menu to **Report Group Name** (if you didn't create it).
+
+<p align="center">
+  <img src="images/groups-page.png" width="200" style="border-radius: 24px; margin: 8px;" alt="A group: its challenge and progress, the leaderboard and members">
+  <img src="images/groups-member-menu.png" width="200" style="border-radius: 24px; margin: 8px;" alt="A member's menu: Remove from Group, Block and Report">
+</p>
 
 Everyone in a group, friends or not, sees each member's name, level, stats and
 challenge progress.
